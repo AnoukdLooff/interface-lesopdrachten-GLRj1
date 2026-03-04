@@ -1,0 +1,10 @@
+.info{
+    width: 400px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+#cartoon1{
+    float: left;
+    margin: 5px 10px;
+}

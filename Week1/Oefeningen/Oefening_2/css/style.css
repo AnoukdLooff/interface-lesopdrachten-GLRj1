@@ -1,0 +1,24 @@
+body {
+    background-color: #ffffdc;
+}
+
+
+h1 {
+    color: #0001ff;
+}
+
+.groen {
+    color: #2e7527;
+}
+
+.rood {
+    color: #ff473d;
+}
+
+p {
+    font-size: large;
+}
+
+a {
+    font-size: larger;
+}

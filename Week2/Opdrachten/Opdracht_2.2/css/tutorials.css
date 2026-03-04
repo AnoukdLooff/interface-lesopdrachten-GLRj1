@@ -1,0 +1,12 @@
+body{
+    background-image: linear-gradient(plum, rgb(186, 88, 186), purple);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+td, th {
+    padding-right: 30px;
+    padding-left: 10px;
+}
+
